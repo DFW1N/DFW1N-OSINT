@@ -264,7 +264,7 @@ You may find information on your target on these dating websites or find them li
 Some links that scan through sites to find where your target is registered:
 
 - [Knowem](http://www.Knowem.com) - _Searches for usernames on social media sites._
-- [User Search](http://www.usersearch.org) - _Searches for usernames on social media sites._
+- [User Search](https://usersearch.com/) - _Searches for usernames on social media sites._
 - [Xbox Username Checker](https://www.xboxgamertag.com/) - _Search for your target's gamer tag on xbox when was the last time they were online?_
 - [Check Usernames](www.checkusernames.com) - _Check the use of your brand or username on 160 Social Networks._
 
