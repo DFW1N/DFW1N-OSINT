@@ -437,6 +437,7 @@ List of big known search engines used to browse the internet.
 - [Treeverse](https://chrome.google.com/webstore/detail/treeverse/aahmjdadniahaicebomlagekkcnlcila?hl=en-US) - _It takes a conversation on Twitter and breaks it down into a hierarchical tree and tells you who is talking to who and where the connections are._
 - [RevEye](https://chrome.google.com/webstore/detail/reveye-reverse-image-sear/keaaclcjhehbbapnphnmpiklalfhelgf?hl=en) - _Reverse Image Search._
 - [LinkedIn Sales Navigator](https://chrome.google.com/webstore/detail/linkedin-sales-navigator/hihakjfhbmlmjdnnhegiciffjplmdhin) - _Engage with Sales Navigator insights where you're already communicating with prospects and customers._
+- [Scanify Web Guardian](https://chromewebstore.google.com/detail/iiailphaegkfbdjfbelkpfeciakdcobf) - _Checks links and sites for phishing and malware while you browse, using the [Scanify](https://scanify.to) URL, file and IP scanner._
 
 ### [↑](#-table-of-contents) Internet Browsers
 
