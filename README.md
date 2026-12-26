@@ -597,6 +597,7 @@ These programs and tools can be used for OSINT Research to try get a understandi
 So you have your target's phone number. Use these OSINT tools to assist with your investigation or background checks:
 
 - [PhoneInfoga](https://github.com/sundowndev/PhoneInfoga) - _PhoneInfoga is one of the most advanced tools to scan phone numbers using only free resources._
+- [WhoseNo Australia](https://www.whoseno.com/whose-number-is-this-australia) - _Look up an Australian number to see spam and scam reports left by other users. Free, ad-supported. Reports are not verified._
 - **PayID** - _Your target may have registered their phone number (or email address, ABN, etc.) with PayID through their bank. You can check this by passing their phone number through your own bank's PayID system - you may be able to retrieve full names or other key pieces of information._
 
 ### [↑](#-table-of-contents) Australian Credit Checks
