@@ -615,6 +615,7 @@ You may have found the company or name of your target. Why not check if they hav
 Companies need to be registered with ASIC, as well as business names. You can find information about companies tied to their ACNs (Australian _company_ numbers) as well as information behind sole traders (including home addresses in some cases, if they haven't marked themselves as anonymous in the Australian Electoral Role). ASIC also offers the ability to obtain company filings for a fee.
 
 - [ASIC Search](https://connectonline.asic.gov.au/RegistrySearch/faces/landing/SearchRegisters.jspx?_afrLoop=3003402451040482&_afrWindowMode=0&_adf.ctrl-state=a3dcbrikg_4)
+- [Australian Commonwealth Declared Private Hospitals & APRA Health Fund Directory](https://healthcovercompare.com.au/hospitals/) - _Searchable open-data registry of all 272 Commonwealth-declared Australian private hospitals (with Department of Health provider numbers, street addresses, suburbs, and parent corporate operators) and 47 APRA-registered health insurers._
 
 ### [↑](#-table-of-contents) Report Generators
 
